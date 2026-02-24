@@ -1,0 +1,18 @@
+# ignore specific files
+mockData.json
+data.txt
+
+
+# build / cache folders
+node_modules/
+.parcel-cache/
+dist/
+build/
+
+# env files
+.env
+.env.local
+
+
+dist
+.DS_Store
